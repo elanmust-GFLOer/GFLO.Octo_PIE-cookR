@@ -1,5 +1,8 @@
 # GFLO.Octo_PIE-cookR 🐙⚛️🧬
 
+GFLO Octo_PIE-cookR is a documentary blueprint for integrating OctoPush, OctoPartnR, and GFLO PIE. It describes a human-reviewed path from evidenced activity to revocable XP and access, with adapter contracts, a threat model, and acceptance criteria. This is an architecture proposal only: no deployed integration, rewards, wallet linkage, or security audit is claimed. Start with `docs/BLUEPRINT-v0.1.md`.
+
+
 **GFLO Sovereign Integration Reactor — Blueprint v0.1**
 
 > Cook the bridges, don't merge the chains.
